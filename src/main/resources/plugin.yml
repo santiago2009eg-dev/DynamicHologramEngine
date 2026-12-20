@@ -1,0 +1,20 @@
+name: DynamicHologramEngine
+version: ${project.version}
+main: com.dynamicmc.hologramengine.DynamicHologramEngine
+api-version: '1.20'
+authors: [DynamicMC]
+description: Motor de hologramas de texto e items animados. Creado por DynamicMC.
+commands:
+  dhe:
+    description: Gestiona los hologramas de DynamicHologramEngine
+    aliases: [dynamichologram, hologramengine, dynamichologramengine]
+    usage: /dhe help
+permissions:
+  dynamichologramengine.admin:
+    description: Acceso completo a DynamicHologramEngine
+    default: op
+    children:
+      dynamichologramengine.use: true
+  dynamichologramengine.use:
+    description: Ver lista, informacion y teletransportarse a hologramas
+    default: false

@@ -1,0 +1,41 @@
+# DynamicHologramEngine - configuracion (creado por DynamicMC)
+# Colores en el prefijo con &. Los hologramas se guardan en holograms.yml
+
+prefix: "&8[&bDynamicHologramEngine&8] &7"
+
+# Cada cuantos segundos se guardan los cambios pendientes (en segundo plano)
+autosave-seconds: 30
+
+# Valores por defecto de los hologramas nuevos
+defaults:
+  scale: 1.0          # tamano (0.5 pequeno, 1 mediano, 2 grande, 4 enorme)
+  spacing: 0.28       # separacion entre lineas (en bloques, a escala 1)
+  distance: 128       # distancia de visualizacion en bloques
+  font: default       # default, uniform, alt, illageralt o namespace:clave
+  alignment: center   # left, center, right
+
+# Items animados
+animation:
+  interval-ticks: 2        # cada cuantos ticks se actualiza la animacion (menos = mas suave, mas carga)
+  default-speed: 1.0
+  default-item-scale: 0.6
+  default-mode: FIXED      # NONE, FIXED, GROUND, GUI, HEAD, THIRDPERSON_RIGHTHAND...
+
+# Limites
+limits:
+  max-distance: 1024
+  max-scale: 20.0
+  max-lines: 40
+  max-holograms: 5000
+
+# Posicion al crear / mover
+creation:
+  y-offset: 1.8       # altura sobre tus pies (0 = exactamente tus coordenadas)
+  snap-degrees: 45    # la orientacion fija se ajusta a multiplos de este angulo (0 = exacta)
+
+# Apariencia
+render:
+  text-shadow: true
+  see-through: false
+  default-background: false   # true = fondo oscuro vanilla, false = transparente
+  fullbright: true            # texto siempre iluminado (mejor legibilidad)
